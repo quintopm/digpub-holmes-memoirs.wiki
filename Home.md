@@ -5,3 +5,5 @@ I finished the Gloria Scott, Greet Interpreter, and Musgrave Ritual gists. Pleas
 I finished Silver Blaze, Crooked Man, and Final Problem. I'll look through Anna's chapters. -Maggie
 
 I finished Yellow-Face, the Stock Brokers Clerk, and the Resident Patient. I will look through Maggie's chapters. -- Paige
+
+I will look through Paige's chapters. -Anna
