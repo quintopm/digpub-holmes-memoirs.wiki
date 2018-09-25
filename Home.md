@@ -6,4 +6,4 @@ I finished Silver Blaze, Crooked Man, and Final Problem. I'll look through Anna'
 
 I finished Yellow-Face, the Stock Brokers Clerk, and the Resident Patient. I will look through Maggie's chapters. -- Paige
 
-I will look through Paige's chapters. -Anna
+I will look through Paige's chapters. -Anna   NOTE: Paige, you did not use the abbr tag for any of the "Mr."s  in your chapters. Please add these.
